@@ -1,0 +1,32 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración local / secretos
+.env
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de editores
+.vscode/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset crudo (se descarga aparte, no se sube al repo)
+data/*.csv
+
+# Modelos entrenados y artefactos pesados
+models/*.keras
+models/*.h5
+models/*tokenizer*
